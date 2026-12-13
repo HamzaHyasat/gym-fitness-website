@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Titans Gym - Join Membership</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+  <header>
+    <div class="container nav-bar">
+      <a href="index.html" class="logo">Titans Gym</a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="hamburger" aria-label="Toggle Menu">&#9776;</label>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="classes.html">Classes</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="join.html" class="active">Join</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Membership Form</h1>
+        <p>Fill out your details to join the gym</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="form-box">
+          <form action="#" method="post">
+            <fieldset>
+              <legend>Personal Details</legend>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="full-name">Full Name *</label>
+                  <input type="text" id="full-name" name="full_name" placeholder="Enter your full name"
+                    pattern="[A-Za-z\s]{3,50}" title="Use letters and spaces (3 to 50 characters)" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="phone">Phone Number *</label>
+                  <input type="tel" id="phone" name="phone" placeholder="0790000000" pattern="[0-9+\-\s]{8,15}"
+                    title="Enter a valid phone number" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">Email Address *</label>
+                  <input type="email" id="email" name="email" placeholder="name@example.com" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="start-date">Start Date *</label>
+                  <input type="date" id="start-date" name="start_date" required />
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Body Info</legend>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="age">Age *</label>
+                  <input type="number" id="age" name="age" min="14" max="80" placeholder="24" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="weight">Weight (kg) *</label>
+                  <input type="number" id="weight" name="weight" min="35" max="250" placeholder="75" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="height">Height (cm) *</label>
+                  <input type="number" id="height" name="height" min="120" max="230" placeholder="178" required />
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Membership &amp; Goals</legend>
+
+              <div class="form-group">
+                <label>Plan Duration *</label>
+                <div class="inline-options">
+                  <label><input type="radio" name="duration" value="1_month" required /> 1 Month</label>
+                  <label><input type="radio" name="duration" value="3_months" /> 3 Months</label>
+                  <label><input type="radio" name="duration" value="1_year" /> 1 Year</label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="goal">Main Goal *</label>
+                <select id="goal" name="goal" required>
+                  <option value="" disabled selected>-- Select your goal --</option>
+                  <option value="weight_loss">Weight Loss</option>
+                  <option value="muscle_gain">Muscle Gain</option>
+                  <option value="general_fitness">General Fitness</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>Interested Classes</label>
+                <div class="inline-options">
+                  <label><input type="checkbox" name="classes" value="cardio" /> Cardio &amp; HIIT</label>
+                  <label><input type="checkbox" name="classes" value="strength" /> Strength &amp; Cross</label>
+                  <label><input type="checkbox" name="classes" value="yoga" /> Yoga &amp; Pilates</label>
+                  <label><input type="checkbox" name="classes" value="boxing" /> Fitness Boxing</label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="notes">Notes</label>
+                <textarea id="notes" name="notes" rows="4" placeholder="Any preferred times or notes..."></textarea>
+              </div>
+            </fieldset>
+
+            <div class="form-row">
+              <button type="submit" class="btn">Submit</button>
+              <button type="reset" class="btn btn-secondary">Reset</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Titans Gym. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
